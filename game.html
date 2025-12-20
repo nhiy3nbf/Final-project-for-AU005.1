@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Snake Game | Play</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+    <header class="head">
+        <div class="logo">🐍 Snake Game</div>
+        <nav class="navbar">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="history.html">History</a></li>
+                <li><a href="game.html">Game</a></li>
+                <li><a href="lb.html">Leaderboard</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main class="game-wrap">
+        <div class="game-panel">
+            <div class="top-bar">
+                Score: <span id="score">0</span>
+            </div>
+            <canvas id="game" width="360" height="360"></canvas>
+            <button id="startBtn" class="start-btn">Start Game</button>
+            <div class="controls">
+                <button data-dir="up">▲</button>
+                <div class="middle">
+                    <button data-dir="left">◀</button>
+                    <button data-dir="down">▼</button>
+                    <button data-dir="right">▶</button>
+                </div>
+            </div>
+        </div>
+    </main>
+    <footer>
+        <p>Nguyen Danh Thang | thangnguyen@gmail.com | Asia University Vietnam</p>
+    </footer>
+</div>
+    <script src="game.js"></script>
+</body>
+</html>

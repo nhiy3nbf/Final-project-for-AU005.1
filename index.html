@@ -1,42 +1,66 @@
-<!-- FILE: index.html -->
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no" />
-  <title>Classic Snake</title>
-  <link rel="stylesheet" href="style.css" />
+    <meta charset="UTF-8">
+    <title>Snake Game | Home</title>
+    <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-  <!-- START PAGE -->
-  <div class="start-page" id="startPage">
-    <h1>🐍 Classic Snake</h1>
-    <p>Use Arrow Keys / WASD<br>or on-screen buttons</p>
-    <button id="startBtn">START GAME</button>
-  </div>
+<div class="container">
+    <header class="head">
+        <div class="logo">🐍 Snake Game</div>
+        <nav class="navbar">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="history.html">History</a></li>
+                <li><a href="game.html">Game</a></li>
+                <li><a href="lb.html">Leaderboard</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main class="content">
+        <section class="hero hero-split">
+            <div class="hero-text">
+                <h1>Classic Snake Game</h1>
+                <p>
+                    A modern remake of the legendary Snake game.
+                    Simple controls, smooth gameplay, endless fun.
+                </p>
+                <a href="game.html" class="hero-btn">▶ Play Now</a>
+            </div>
 
-  <!-- GAME PAGE -->
-  <div class="game-wrap hidden" id="gameWrap">
-    <div class="top-bar">Score: <span id="score">0</span></div>
-
-    <canvas id="game" width="360" height="360"></canvas>
-
-    <!-- Mobile Controls -->
-    <div class="controls">
-      <button data-dir="up">▲</button>
-      <div class="middle">
-        <button data-dir="left">◀</button>
-        <button data-dir="down">▼</button>
-        <button data-dir="right">▶</button>
-      </div>
-    </div>
-  </div>
-
-  <audio id="eatSound" src="eat.wav"></audio>
-  <audio id="dieSound" src="die.wav"></audio>
-
-  <script src="game.js"></script>
+            <div class="hero-image">
+                <img src="img\snake_home.avif" alt="Snake Game">
+            </div>
+        </section>
+        <section class="features">
+            <div class="card">
+                <h3>🎮 Easy Controls</h3>
+                <p>Play using keyboard or on-screen buttons.</p>
+            </div>
+            <div class="card">
+                <h3>⚡ Smooth Gameplay</h3>
+                <p>Optimized movement and clean design.</p>
+            </div>
+            <div class="card">
+                <h3>🏆 High Scores</h3>
+                <p>Beat your best record every time.</p>
+            </div>
+        </section>
+        <section class="how-to">
+            <h2>How to Play</h2>
+            <ol>
+                <li>Click <strong>Play Now</strong></li>
+                <li>Press <strong>Start Game</strong></li>
+                <li>Use arrow keys or buttons to move</li>
+                <li>Eat food and avoid walls</li>
+            </ol>
+        </section>
+    </main>
+    <footer>
+        <p>Nguyen Danh Thang | thangnguyen@gmail.com | Asia University Vietnam</p>
+    </footer>
+</div>
 </body>
 </html>
-
-
